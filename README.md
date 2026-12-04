@@ -1,44 +1,52 @@
-# 📘 PF Lab Tasks – Programming Fundamentals (NUCES)
+# 🏠 Post-Lab – Programming Fundamentals (FAST NUCES)
 
-A collection of C programming exercises completed for the **Programming Fundamentals** course lab, covering conditionals, loops, I/O handling, and basic arithmetic problems.
+Take-home tasks and assignments completed **after** the lab sessions.
+**Student:** Rayyan Ahmed · **Roll No.:** 26K-3168
 
-## 🌿 Branches
-| Branch | Description |
-|---|---|
-| `main` | Base repository setup |
-| `In-Lab` | Programs written during lab sessions |
-| `Post-Lab` | Programs completed after lab sessions (this branch) |
+> Other branches: [`main`](https://github.com/ceoraynuc/Programming-Fundamentals-NUCES/tree/main) (overview and setup guide) · [`In-Lab`](https://github.com/ceoraynuc/Programming-Fundamentals-NUCES/tree/In-Lab) (lab-session work) · [`practice`](https://github.com/ceoraynuc/Programming-Fundamentals-NUCES/tree/practice) (exam revision)
 
-## 📂 Tasks Included
+---
 
-| # | Task | Concepts Used |
-|---|------|----------------|
-| 1 | [Scholarship Eligibility Checker](./1_scholarship_eligibility.c) | Relational operators, `||`, if-else |
-| 2 | [Library Fine Calculator](./2_library_fine.c) | Nested if-else, relational operators |
-| 3 | [Student Name Registration](./3_student_name_fgets.c) | `fgets()`, `puts()`, single-char input |
-| 4 | [Rectangle Area & Perimeter](./4_rectangle_area_perimeter.c) | Arithmetic operators |
-| 5 | [Square and Cube of a Number](./5_square_cube.c) | Arithmetic operators |
-| 6 | [Celsius to Fahrenheit Converter](./6_celsius_to_fahrenheit.c) | Formula-based calculation |
-| 7 | [Average of Three Numbers](./7_average_three_numbers.c) | Arithmetic operators |
-| 8 | [Pass/Fail Checker](./8_pass_fail.c) | Relational operators, if-else |
+## 📂 Task sheets (in course order)
 
-## ⚙️ How to Compile & Run
+Each folder has a `README.md` listing every task, what it does and the concepts used.
 
-```bash
-gcc filename.c -o output
-./output
+| # | Folder | Topic | Programs |
+|---|---|---|---|
+| 1 | [Basics (branch root, files 1–8)](#1-basics--branch-root-files) | Arithmetic, if-else, `fgets` | 8 |
+| 2 | [Lab5_Conditionals](./Lab5_Conditionals) | Real-life decision problems with if-else | 8 |
+| 3 | [Lab5_Nested_If_Switch](./Lab5_Nested_If_Switch) | Nested if and nested switch | 5 |
+| 4 | [2026-10-04_Practice_Assignment_01](./2026-10-04_Practice_Assignment_01) | Assignment 01: ternary, math functions, bitwise operators | 6 |
+| 5 | [Practice_Loops_Arrays](./Practice_Loops_Arrays) | Loops and 1D arrays | 12 |
+| 6 | [2026-10-20_Patterns_and_Arrays](./2026-10-20_Patterns_and_Arrays) | Patterns, 2D and 3D arrays | 6 |
+| 7 | [2026-11-05_PostLab_3DArrays_Pointers_UDFs](./2026-11-05_PostLab_3DArrays_Pointers_UDFs) | 3D arrays, pointers, user-defined functions | 10 |
+| 8 | [2026-12-04_PostLab_Dynamic_Memory](./2026-12-04_PostLab_Dynamic_Memory) | malloc, calloc, realloc, free | 5 |
+
+---
+
+## 1. Basics – branch root files
+
+| # | File | What the program does | Concepts |
+|---|---|---|---|
+| 1 | [1_scholarship_eligibility.c](./1_scholarship_eligibility.c) | Scholarship decision from marks percentage and family income | Relational and logical operators, if-else |
+| 2 | [2_library_fine.c](./2_library_fine.c) | Fine based on how many days a book is late | Nested if-else |
+| 3 | [3_student_name_fgets.c](./3_student_name_fgets.c) | Reads a full name with spaces, then a single character | `fgets()`, removing `'\n'`, `%c` |
+| 4 | [4_rectangle_area_perimeter.c](./4_rectangle_area_perimeter.c) | Area and perimeter of a rectangle | Arithmetic operators |
+| 5 | [5_square_cube.c](./5_square_cube.c) | Square and cube of an integer | `long long`, arithmetic |
+| 6 | [6_celsius_to_fahrenheit.c](./6_celsius_to_fahrenheit.c) | °C → °F | Formula, `float` |
+| 7 | [7_average_three_numbers.c](./7_average_three_numbers.c) | Average of three numbers | Arithmetic, `float` division |
+| 8 | [8_pass_fail.c](./8_pass_fail.c) | Pass / fail from marks | if-else |
+
+---
+
+## ⚙️ How to compile and run
+
+```
+cd Lab5_Conditionals
+gcc -Wall task1_rickshaw_fare.c -o task1
+task1          (Windows)
+./task1        (Linux / macOS)
 ```
 
-**Example:**
-```bash
-gcc 1_scholarship_eligibility.c -o scholarship
-./scholarship
-```
-
-## 🛠️ Tools Used
-- Language: **C**
-- Compiler: **GCC**
-- Version Control: **Git & GitHub**
-
-## 👤 Author
-Programming Fundamentals — NUCES
+Assignment 01 Q2 uses `math.h`; on Linux add `-lm`: `gcc 26k-3168_Q2.c -o q2 -lm`.
+New to this? See [GETTING_STARTED.md on main](https://github.com/ceoraynuc/Programming-Fundamentals-NUCES/blob/main/GETTING_STARTED.md).
