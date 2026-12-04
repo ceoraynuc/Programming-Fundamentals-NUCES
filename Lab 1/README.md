@@ -1,3 +1,5 @@
-# Lab 1
+# Lab 1 – Introduction
 
-Work for Lab 1 will be added here.
+No programs were saved for this lab session.
+
+⬅️ [Back to all labs](../README.md)
